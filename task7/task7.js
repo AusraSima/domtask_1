@@ -14,6 +14,3 @@ const removeHighlight = () => {
 box.addEventListener("mouseover", highlightBox);
 box.addEventListener("mouseout", removeHighlight);
 
-
-const div = document.getElementById("box");
-div.addEventListener("mouseover", highlightBox);
